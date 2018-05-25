@@ -26,7 +26,7 @@ It may even be broken now (but my limited testing seems to say that it works).
 Making the calculator work offline on desktop browsers can be done in two easy steps.
 
 1. Navigate to the [calculator.](https://illustra.github.io/gwa)
-2. Once it has finished loading, add the calculator to your bookmarks by pressing <kbd>Ctrl</kbd><kbd>D</kbd> (or <kbd>⌘ Command</kbd> <kbd>D</kbd> on Macs).
+2. Once it has finished loading, add the calculator to your bookmarks by pressing <kbd>Ctrl</kbd><kbd>D</kbd> (or <kbd>⌘ Command</kbd><kbd>D</kbd> on Macs).
 
 You can see if the calculator successfully loads offline by temporarily switching off Wi-Fi and clicking the bookmark.
 
@@ -38,7 +38,7 @@ Open Safari and navigate to the calculator at [https://illustra.github.io/gwa]()
 
 Tap the Share button  &nbsp; ![Share button](https://developer.apple.com/ios/human-interface-guidelines/images/icons/navigation_bar_toobar_icons/Navigation_Action.png) &nbsp; and choose **Add to Home Screen.**
 
-<p align="center"><img src="https://imgur.com/eRI5U1C.png" width="250"><img src="https://imgur.com/TqtYslk.png" width="250"></p>
+<p align="center"><img src="https://imgur.com/eRI5U1C.png" width="300"><img src="https://imgur.com/TqtYslk.png" width="300"></p>
 
 On the screen that appears, tap **Add.**
 
@@ -50,7 +50,7 @@ Safari will close and you will be taken back to your home screen. The calculator
 
 See if it works!
 
-<p align="center"><img src="https://imgur.com/06pDQX3.png" width="250"><img src="https://imgur.com/o8QiVrA.png" width="250"></p>
+<p align="center"><img src="https://imgur.com/06pDQX3.png" width="300"><img src="https://imgur.com/o8QiVrA.png" width="300"></p>
 
 ## Installing on Chrome for Android
 
@@ -62,7 +62,7 @@ If this is the first time that Chrome loads the calculator, it will show an inst
 
 Otherwise, open the Chrome menu and tap **Add to Home screen.** Tap **Add** on the dialog that appears.
 
-<p align="center"><img src="https://imgur.com/PJtRlC1.png" width="250"><img src="https://imgur.com/YgfJolH.png" width="250"></p>
+<p align="center"><img src="https://imgur.com/PJtRlC1.png" width="300"><img src="https://imgur.com/YgfJolH.png" width="300"></p>
 
 Chrome will begin installing the app and will notify you when it's done.
 
