@@ -1,6 +1,6 @@
-**Working offline**
+**[Working offline](http://by.jared.gq/gwaoffline)**
 
-* [Desktop browsers](http://by.jared.gq/gwaoffline)
+* [Desktop browsers](https://github.com/illustra/gwa/wiki/Working-offline#desktop-browsers)
 * [Installing on iOS](https://github.com/illustra/gwa/wiki/Installing-on-iOS)
 * [Installing on Chrome for Android](https://github.com/illustra/gwa/wiki/Installing-on-Chrome-for-Android)
 * [Installing on Firefox for Android](https://github.com/illustra/gwa/wiki/Installing-on-Firefox-for-Android)
