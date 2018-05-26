@@ -1,3 +1,7 @@
+**Note:** You need an Internet connection to download the calculator and to allow it to update itself regularly. 
+
+<hr>
+
 Open Chrome and navigate to the calculator at [https://illustra.github.io/gwa]().
 
 If this is the first time that Chrome loads the calculator, it will show an installation banner. Tap **Add to Home Screen.**
