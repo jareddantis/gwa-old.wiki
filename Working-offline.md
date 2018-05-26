@@ -11,11 +11,11 @@ You can also install the calculator as an app on most recent mobile browsers.
 
 | Mobile browser | Supported versions |
 | --- | --- |
-| [Safari](#installing-on-ios) | iOS 11.3+ |
-| [Chrome for Android](#installing-on-chrome-for-android) | 31+ |
-| Opera for Android | 32+ |
-| Firefox for Android | 58+ |
-| Samsung Internet | 4+ |
+| [Safari](https://github.com/illustra/gwa/wiki/Installing-on-iOS) | iOS 11.3+ |
+| [Chrome for Android](https://github.com/illustra/gwa/wiki/Installing-on-Chrome-for-Android) | 31+ |
+| [Opera for Android](https://github.com/illustra/gwa/wiki/Installing-on-Opera-for-Android) | 32+ |
+| [Firefox for Android](https://github.com/illustra/gwa/wiki/Installing-on-Firefox-for-Android) | 58+ |
+| [Samsung Internet](https://github.com/illustra/gwa/wiki/Installing-on-Samsung-Internet) | 4+ |
 
 Please keep in mind that this functionality is **not yet stable** and may break in the future!
 
