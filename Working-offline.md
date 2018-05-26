@@ -28,4 +28,4 @@ Making the calculator work offline on desktop browsers can be done in two easy s
 1. Navigate to the [calculator.](https://illustra.github.io/gwa)
 2. Once it has finished loading, add the calculator to your bookmarks by pressing <kbd>Ctrl</kbd><kbd>D</kbd> (or <kbd>⌘ Command</kbd><kbd>D</kbd> on Macs).
 
-You can see if the calculator successfully loads offline by temporarily switching off Wi-Fi and clicking the bookmark.
+You can see if the calculator successfully loads offline by temporarily disconnecting your computer from the Internet and clicking the bookmark.
