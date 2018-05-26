@@ -18,6 +18,6 @@ Safari will close and you will be taken back to your home screen. The calculator
 
 <p align="center"><img src="https://imgur.com/FCmmAZI.png" width="350"></p>
 
-See if it works!
+See if it works! *You may need to refresh the calculator or remove and add it again to your homescreen when it needs to update itself.*
 
 <p align="center"><img src="https://imgur.com/06pDQX3.png" width="300"><img src="https://imgur.com/o8QiVrA.png" width="300"></p>
