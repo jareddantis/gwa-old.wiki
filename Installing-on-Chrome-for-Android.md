@@ -8,7 +8,7 @@ If this is the first time that Chrome loads the calculator, it will show an inst
 
 <p align="center"><img src="https://imgur.com/VvzAYoF.png" width="350"></p>
 
-Otherwise, open the Chrome menu and tap **Add to Home screen.** Tap **Add** on the dialog that appears.
+Otherwise, open the Chrome menu and tap **Add to Home screen.** If prompted, tap **Add** on the dialog that appears.
 
 <p align="center"><img src="https://imgur.com/PJtRlC1.png" width="300"><img src="https://imgur.com/YgfJolH.png" width="300"></p>
 
