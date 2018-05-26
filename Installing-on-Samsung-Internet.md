@@ -1,3 +1,7 @@
+**Note:** You need an Internet connection to download the calculator and to allow it to update itself regularly.
+
+<hr>
+
 Open Samsung Internet and navigate to the calculator at [https://illustra.github.io/gwa]().
 
 Tap the Plus icon beside the address bar.
