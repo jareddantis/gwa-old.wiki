@@ -1,3 +1,7 @@
+**Note:** You need an Internet connection to download the calculator and to allow it to update itself regularly.
+
+<hr>
+
 You will need **iOS 11.3 or newer** to use the calculator offline.
 
 Open Safari and navigate to the calculator at [https://illustra.github.io/gwa]().
