@@ -12,7 +12,7 @@ Tap **Home screen.**
 
 <p align="center"><img src="https://imgur.com/uSvT6a9.png" width="350"></p>
 
-Tap **Add.**
+If prompted, tap **Add.**
 
 <p align="center"><img src="https://imgur.com/jC2Y3Ml.png" width="350"></p>
 
