@@ -16,6 +16,6 @@ Chrome will begin installing the app and will notify you when it's done.
 
 <p align="center"><img src="https://imgur.com/kuJrqvk.png" width="350"></p>
 
-You should now be able to find the calculator among your other apps.
+You should now be able to find the calculator among your other apps. Congrats! *You may need to refresh the calculator or remove and add it again to your homescreen when it needs to update itself.*
 
 <p align="center"><img src="https://imgur.com/l2TEgna.png" width="350"></p>
