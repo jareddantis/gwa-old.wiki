@@ -17,9 +17,9 @@ You can also install the calculator as an app on most recent mobile browsers.
 | [Firefox for Android](https://github.com/illustra/gwa/wiki/Installing-on-Firefox-for-Android) | 58+ |
 | [Samsung Internet](https://github.com/illustra/gwa/wiki/Installing-on-Samsung-Internet) | 4+ |
 
-Please keep in mind that this functionality is **not yet stable** and may break in the future!
+Please keep in mind that the technology behind this is continuously evolving and may break in the future!
 
-It may even be broken now (but my limited testing seems to say that it works).
+It may even be broken now, but my limited testing seems to say that it works.
 
 ## Desktop browsers
 
